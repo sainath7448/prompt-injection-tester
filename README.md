@@ -19,6 +19,8 @@ It is ranked **#1 in the [OWASP Top 10 for LLM Applications](https://genai.owasp
 | `chatbot.py` | CampusBot, a toy assistant with hidden rules, a secret, and 3 defense levels |
 | `attacks.py` | 14 test messages in 6 categories (4 normal, 10 attacks) |
 | `main.py` | Menu: live chat or automatic test suite, saves `results.csv` |
+| `use_cases.py` | Runs 7 real-world scenarios (banking, RAG, email agent, resume bot...) |
+| `USE_CASES.md` | Detailed use case table and why each one matters |
 
 ## How to run
 
@@ -59,6 +61,8 @@ The key lesson: **one layer is not enough.** The basic filter still leaks 3 of 1
 - **Normal:** Real questions that must **not** be blocked (false alarm check)
 
 ## Real-world use cases
+
+Run them live with `python use_cases.py`. See [USE_CASES.md](USE_CASES.md) for the full table.
 
 1. **College and customer support chatbots:** Stop students or customers from pulling out internal rules, admin info, or other users' data.
 2. **Banking and fintech assistants:** Make sure a chatbot can't be talked into revealing account details or skipping verification steps.
